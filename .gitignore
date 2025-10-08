@@ -12,4 +12,4 @@ wheels/
 # data
 data/faces/*
 data/trained_svn_ai_model/*
-data/pers_db-json
+data/pers_db.json
