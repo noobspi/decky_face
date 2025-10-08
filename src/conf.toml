@@ -1,12 +1,9 @@
     app_name = "Decky CV - Face Detect"
-    person_db_file = "/home/deck/Documents/python/facedet/data/database/known_persons.json"
 
-    dnn_path = "/home/deck/Documents/python/facedet/data/ai_models"
+    dnn_path = "/home/deck/Documents/python/decky_face/ai_models"
     dnn_min_confidence = 0.5
-
     face_roi_size_rel = 0.10 # 10% der gesamtfläche ist vom gesicht verdeeckt
 
-    data_persons = "/home/deck/Documents/python/facedet/data/database/known_persons.json"
-    data_faces_path = "/home/deck/Documents/python/facedet/data/database/faces"
-    
-    data_faces_trainied_models = "/home/deck/Documents/python/facedet/data/database/trained_ai_models"
+    person_db_file = "/home/deck/Documents/python/decky_face/data/faces/pers_db.json"
+    data_faces_path = "/home/deck/Documents/python/decky_face/data/faces"   
+    data_faces_trainied_models = "/home/deck/Documents/python/decky_face/data/trained_svn_ai_model"

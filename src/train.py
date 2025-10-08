@@ -15,7 +15,7 @@ conf = AppConfig.load(toml_files=['conf.toml'])
 
 # read persons database
 try:
-    fn = conf.person_db_file
+    fn = conf.person_db_file # type: ignore
     with open(fn, 'r') as json_file:
         persons = json.load(json_file)
 except Exception as e:
