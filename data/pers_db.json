@@ -1,0 +1,16 @@
+{
+  "persons": [
+    {
+      "nickname": "julia",
+      "fullname": "Julia Hinterseer-Pinter"
+    },
+    {
+      "nickname": "bernd",
+      "fullname": "Bernd Pinter"
+    },
+    {
+      "nickname": "p01",
+      "fullname": "Bernd Pi"
+    }
+  ]
+}
